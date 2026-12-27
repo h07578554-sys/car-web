@@ -1,0 +1,32 @@
+{
+  "name": "velocity-x-experience",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "build:pages": "node scripts/build-pages.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "images:prepare": "node scripts/prepare-images.mjs",
+    "verify": "node scripts/verify.mjs",
+    "verify:lighthouse": "node scripts/verify.mjs --lighthouse"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^6.0.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "lighthouse": "^13.9.1",
+    "sharp": "^0.35.6",
+    "vite": "^6.0.5"
+  }
+}
